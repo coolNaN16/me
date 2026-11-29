@@ -1,2 +1,2 @@
 # me
-Hello, world!
+Just a personal website and portofolio.
