@@ -1,0 +1,12 @@
+body {
+    background-image: url(./assets/brick.png);
+    background-repeat: repeat;
+    text-align: center;
+    place-items: center;
+    font-family: cursive;
+    color: rgb(255, 245, 218);
+}
+
+* {
+    box-sizing: border-box;
+}
